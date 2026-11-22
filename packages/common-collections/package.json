@@ -1,0 +1,24 @@
+{
+  "name": "@charlie-portfolio/common-collections",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "exports": {
+    "./*": "./src/*"
+  },
+  "scripts": {
+    "astro": "astro",
+    "astro:sync": "astro sync",
+    "build": "astro build",
+    "check:lint": "eslint .",
+    "fix:lint": "eslint --fix ."
+  },
+  "devDependencies": {
+    "@charlie-portfolio/config-eslint": "workspace:*",
+    "@charlie-portfolio/config-tsconfig": "workspace:*",
+    "eslint": "catalog:"
+  },
+  "peerDependencies": {
+    "astro": "catalog:"
+  }
+}
