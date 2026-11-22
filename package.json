@@ -12,7 +12,8 @@
     "fix:lint": "pnpm --recursive --if-present fix:lint",
     "portfolio:build": "pnpm --filter @charlie-portfolio/portfolio astro:build",
     "portfolio:dev": "pnpm --filter @charlie-portfolio/portfolio astro:dev",
-    "portfolio:preview": "pnpm --filter @charlie-portfolio/portfolio astro:preview"
+    "portfolio:preview": "pnpm --filter @charlie-portfolio/portfolio astro:preview",
+    "prepare": "husky"
   },
   "devDependencies": {
     "husky": "catalog:",
