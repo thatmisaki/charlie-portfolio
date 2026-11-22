@@ -1,0 +1,26 @@
+{
+  "name": "@charlie-portfolio/portfolio",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "astro": "astro",
+    "astro:build": "astro build",
+    "astro:dev": "astro dev",
+    "astro:preview": "astro preview",
+    "astro:sync": "astro sync",
+    "fix:lint": "eslint --fix ."
+  },
+  "dependencies": {
+    "astro": "catalog:"
+  },
+  "devDependencies": {
+    "@charlie-portfolio/config-eslint": "workspace:*",
+    "@charlie-portfolio/config-tailwindcss": "workspace:*",
+    "@charlie-portfolio/config-tsconfig": "workspace:*",
+    "@tailwindcss/vite": "catalog:",
+    "@types/node": "catalog:",
+    "eslint": "catalog:",
+    "tailwindcss": "catalog:"
+  }
+}

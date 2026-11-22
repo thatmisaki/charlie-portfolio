@@ -1,0 +1,35 @@
+{
+  "name": "charlie-portfolio",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "astro:sync": "pnpm --recursive --if-present astro:sync",
+    "fix:format": "prettier --write .",
+    "fix:lint": "pnpm --recursive --if-present fix:lint",
+    "portfolio:build": "pnpm --filter @charlie-portfolio/portfolio astro:build",
+    "portfolio:dev": "pnpm --filter @charlie-portfolio/portfolio astro:dev",
+    "portfolio:preview": "pnpm --filter @charlie-portfolio/portfolio astro:preview"
+  },
+  "devDependencies": {
+    "husky": "catalog:",
+    "prettier": "catalog:",
+    "prettier-plugin-astro": "catalog:",
+    "prettier-plugin-classnames": "catalog:",
+    "prettier-plugin-merge": "catalog:",
+    "prettier-plugin-tailwindcss": "catalog:"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^12.21.0"
+    },
+    "runtime": {
+      "name": "node",
+      "version": ">=24.0.0"
+    }
+  }
+}

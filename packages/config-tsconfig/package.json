@@ -1,0 +1,10 @@
+{
+  "name": "@charlie-portfolio/config-tsconfig",
+  "private": true,
+  "exports": {
+    ".": "./tsconfig.json"
+  },
+  "peerDependencies": {
+    "astro": "catalog:"
+  }
+}
