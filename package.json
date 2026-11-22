@@ -7,12 +7,16 @@
     "packages/*"
   ],
   "scripts": {
-    "astro:sync": "pnpm --recursive --if-present astro:sync",
+    "astro:sync": "turbo run astro:sync",
+    "build": "turbo run build",
+    "check": "turbo run check",
+    "check:format": "prettier --check .",
+    "check:lint": "turbo run check:lint",
+    "fix": "turbo run fix",
     "fix:format": "prettier --write .",
-    "fix:lint": "pnpm --recursive --if-present fix:lint",
-    "portfolio:build": "pnpm --filter @charlie-portfolio/portfolio astro:build",
-    "portfolio:dev": "pnpm --filter @charlie-portfolio/portfolio astro:dev",
-    "portfolio:preview": "pnpm --filter @charlie-portfolio/portfolio astro:preview",
+    "fix:lint": "turbo run fix:lint",
+    "portfolio:dev": "pnpm --filter @charlie-portfolio/portfolio dev",
+    "portfolio:preview": "pnpm --filter @charlie-portfolio/portfolio preview",
     "prepare": "husky"
   },
   "devDependencies": {
@@ -21,7 +25,8 @@
     "prettier-plugin-astro": "catalog:",
     "prettier-plugin-classnames": "catalog:",
     "prettier-plugin-merge": "catalog:",
-    "prettier-plugin-tailwindcss": "catalog:"
+    "prettier-plugin-tailwindcss": "catalog:",
+    "turbo": "catalog:"
   },
   "devEngines": {
     "packageManager": {

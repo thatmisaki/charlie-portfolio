@@ -5,11 +5,12 @@
   "type": "module",
   "scripts": {
     "astro": "astro",
-    "astro:build": "astro build",
-    "astro:dev": "astro dev",
-    "astro:preview": "astro preview",
     "astro:sync": "astro sync",
-    "fix:lint": "eslint --fix ."
+    "build": "astro build",
+    "check:lint": "eslint .",
+    "dev": "astro dev",
+    "fix:lint": "eslint --fix .",
+    "preview": "astro preview"
   },
   "dependencies": {
     "astro": "catalog:"

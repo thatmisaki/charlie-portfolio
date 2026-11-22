@@ -1,0 +1,45 @@
+{
+  "$schema": "https://turborepo.dev/schema.json",
+  "tasks": {
+    "astro:sync": {
+      "dependsOn": ["^astro:sync"],
+      "outputs": [".astro/**"]
+    },
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": [".astro/**", "dist/**"]
+    },
+    "check": {
+      "dependsOn": ["check:lint", "//#check:format"]
+    },
+    "check:lint": {
+      "dependsOn": ["^astro:sync", "^check:lint"]
+    },
+    "fix": {
+      "dependsOn": ["fix:lint", "//#fix:format"]
+    },
+    "fix:lint": {
+      "dependsOn": ["^astro:sync", "^fix:lint"],
+      "cache": false
+    },
+    "//#check:format": {
+      "inputs": [
+        "**/*.{ts,tsx,js,jsx,mjs,css,md,json,astro}",
+        "!**/.turbo/*",
+        "!**/node_modules/*",
+        "!**/dist/*",
+        ".prettierignore"
+      ]
+    },
+    "//#fix:format": {
+      "inputs": [
+        "**/*.{ts,tsx,js,jsx,mjs,css,md,json,astro}",
+        "!**/.turbo/*",
+        "!**/node_modules/*",
+        "!**/dist/*",
+        ".prettierignore"
+      ],
+      "cache": false
+    }
+  }
+}
