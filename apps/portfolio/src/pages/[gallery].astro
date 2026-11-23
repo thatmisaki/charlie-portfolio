@@ -1,0 +1,100 @@
+---
+import { Image } from "astro:assets";
+
+import type { GetStaticPaths } from "astro";
+
+import type { ImageMeta } from "@charlie-portfolio/common-collections/types/index.ts";
+
+import type { GalleryName } from "@charlie-portfolio/common-ui/types/index.ts";
+
+import { getEntries, getEntry } from "astro:content";
+
+import { GALLERY_NAMES } from "@charlie-portfolio/common-ui/constants/index.ts";
+
+import PageLayout from "@/layouts/PageLayout.astro";
+
+export interface Params {
+  gallery: GalleryName;
+}
+
+export interface Props {
+  images: readonly ImageMeta[];
+}
+
+export const getStaticPaths = (async () => {
+  return await Promise.all(
+    GALLERY_NAMES.map(async (galleryName) => {
+      const galleryEntry = await getEntry("galleries", galleryName);
+
+      if (galleryEntry == undefined) {
+        throw new Error(`Invalid gallery entry: ${galleryName}`);
+      }
+
+      const imageEntries = await getEntries(galleryEntry.data.images);
+
+      return {
+        params: { gallery: galleryName },
+        props: {
+          images: imageEntries.map((entry) => ({
+            title: entry.id,
+            ...entry.data,
+          })),
+        },
+      };
+    }),
+  );
+}) satisfies GetStaticPaths;
+
+const { gallery: _gallery } = Astro.params;
+
+const { images } = Astro.props;
+---
+
+<PageLayout>
+  <main
+    data-grid-lanes
+    id="gallery"
+    class="group grid flex-1 grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 data-grid-lanes:supports-grid-lanes:grid-lanes"
+  >
+    {
+      images.map((image) => (
+        <a
+          href="#"
+          class="image-card overflow-hidden transition-[opacity,translate] delay-[calc((sibling-index()-1)*var(--stagger,50ms))] not-data-loaded:group-data-[script=enabled]/root:translate-y-4 not-data-loaded:group-data-[script=enabled]/root:opacity-0 not-group-data-grid-lanes:md:aspect-square not-supports-grid-lanes:md:aspect-square"
+        >
+          <Image
+            src={image.asset}
+            alt={image.title}
+            class="size-full object-cover transition-transform delay-100 motion-safe:hover:scale-105"
+          />
+        </a>
+      ))
+    }
+  </main>
+</PageLayout>
+
+<script>
+  const gallery = document.getElementById("gallery");
+
+  if (gallery == undefined) {
+    throw new Error("Couldn't get `#gallery` element.");
+  }
+
+  for (const image of gallery.querySelectorAll("img")) {
+    const reveal = () => {
+      const card = image.closest(".image-card");
+
+      if (card != null && card instanceof HTMLElement) {
+        card.dataset.loaded = "";
+      }
+    };
+
+    if (image.complete) {
+      if (image.naturalWidth > 0) {
+        reveal();
+      }
+    } else {
+      image.addEventListener("load", reveal, { once: true });
+    }
+  }
+</script>

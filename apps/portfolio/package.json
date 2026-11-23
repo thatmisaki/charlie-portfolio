@@ -16,6 +16,8 @@
     "astro": "catalog:"
   },
   "devDependencies": {
+    "@charlie-portfolio/common-collections": "workspace:*",
+    "@charlie-portfolio/common-ui": "workspace:*",
     "@charlie-portfolio/config-eslint": "workspace:*",
     "@charlie-portfolio/config-tailwindcss": "workspace:*",
     "@charlie-portfolio/config-tsconfig": "workspace:*",

@@ -251,6 +251,12 @@ importers:
         specifier: 'catalog:'
         version: 7.4.13(@types/node@26.6.6)(jiti@2.7.0)(yaml@2.9.1)
     devDependencies:
+      '@charlie-portfolio/common-collections':
+        specifier: workspace:*
+        version: link:../../packages/common-collections
+      '@charlie-portfolio/common-ui':
+        specifier: workspace:*
+        version: link:../../packages/common-ui
       '@charlie-portfolio/config-eslint':
         specifier: workspace:*
         version: link:../../packages/config-eslint
@@ -272,6 +278,38 @@ importers:
       tailwindcss:
         specifier: 'catalog:'
         version: 4.3.5
+
+  packages/common-collections:
+    dependencies:
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.13(@types/node@26.6.6)(jiti@2.7.0)(yaml@2.9.1)
+    devDependencies:
+      '@charlie-portfolio/config-eslint':
+        specifier: workspace:*
+        version: link:../config-eslint
+      '@charlie-portfolio/config-tsconfig':
+        specifier: workspace:*
+        version: link:../config-tsconfig
+      eslint:
+        specifier: 'catalog:'
+        version: 10.15.0(jiti@2.7.0)
+
+  packages/common-ui:
+    dependencies:
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.13(@types/node@26.6.6)(jiti@2.7.0)(yaml@2.9.1)
+    devDependencies:
+      '@charlie-portfolio/config-eslint':
+        specifier: workspace:*
+        version: link:../config-eslint
+      '@charlie-portfolio/config-tsconfig':
+        specifier: workspace:*
+        version: link:../config-tsconfig
+      eslint:
+        specifier: 'catalog:'
+        version: 10.15.0(jiti@2.7.0)
 
   packages/config-eslint:
     dependencies:

@@ -1,1 +1,11 @@
 @import "tailwindcss";
+
+@custom-variant supports-grid-lanes {
+  @supports (display: grid-lanes) {
+    @slot;
+  }
+}
+
+@utility grid-lanes {
+  display: grid-lanes;
+}
