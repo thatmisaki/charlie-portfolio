@@ -2,7 +2,7 @@
   "name": "@charlie-portfolio/config-tailwindcss",
   "private": true,
   "exports": {
-    ".": "./index.css"
+    ".": "./src/tailwind.css"
   },
   "peerDependencies": {
     "tailwindcss": "catalog:"

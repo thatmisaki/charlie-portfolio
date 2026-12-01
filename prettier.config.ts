@@ -2,7 +2,7 @@ import type { Config } from "prettier";
 import type { PluginOptions } from "prettier-plugin-tailwindcss";
 
 export default {
-  tailwindStylesheet: "./packages/config-tailwindcss/index.css",
+  tailwindStylesheet: "./packages/config-tailwindcss/src/tailwind.css",
   tailwindFunctions: ["clsx", "cn", "cva", "twMerge"],
 
   plugins: [

@@ -7,7 +7,7 @@ import tseslint from "typescript-eslint";
 export default defineConfig([
   globalIgnores(["dist", ".astro"]),
   {
-    files: ["**/*.{ts,tsx,astro}"],
+    files: ["**/*.{js,jsx,ts,tsx,astro}", "**/*.astro/*.{js,ts}"],
     extends: [
       tseslint.configs.stylisticTypeChecked,
       tseslint.configs.strictTypeChecked,
@@ -22,6 +22,12 @@ export default defineConfig([
           caughtErrorsIgnorePattern: "^_",
         },
       ],
+      "@typescript-eslint/no-empty-object-type": [
+        "error",
+        {
+          allowInterfaces: "with-single-extends",
+        },
+      ],
     },
     languageOptions: {
       globals: {
@@ -33,5 +39,10 @@ export default defineConfig([
         extraFileExtensions: [".astro"],
       },
     },
+  },
+  // typescript-eslint fails to perform type-checking on virtual files.
+  {
+    files: ["**/*.astro/*.{js,ts}"],
+    extends: [tseslint.configs.disableTypeChecked],
   },
 ]);
