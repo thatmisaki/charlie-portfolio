@@ -22,3 +22,4 @@ catalog:
   tailwind-merge: ^3.7.0
   turbo: ^2.11.13
   typescript-eslint: ^8.73.0
+  knip: ^6.49.0

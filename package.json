@@ -12,15 +12,18 @@
     "check": "turbo run check",
     "check:format": "prettier --check .",
     "check:lint": "turbo run check:lint",
+    "check:unused": "knip",
     "fix": "turbo run fix",
     "fix:format": "prettier --write .",
     "fix:lint": "turbo run fix:lint",
+    "fix:unused": "knip --fix",
     "portfolio:dev": "pnpm --filter @charlie-portfolio/portfolio dev",
     "portfolio:preview": "pnpm --filter @charlie-portfolio/portfolio preview",
     "prepare": "husky"
   },
   "devDependencies": {
     "husky": "catalog:",
+    "knip": "catalog:",
     "prettier": "catalog:",
     "prettier-plugin-astro": "catalog:",
     "prettier-plugin-classnames": "catalog:",

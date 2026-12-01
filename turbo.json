@@ -10,18 +10,19 @@
       "outputs": [".astro/**", "dist/**"]
     },
     "check": {
-      "dependsOn": ["check:lint", "//#check:format"]
+      "dependsOn": ["check:lint", "//#check:format", "//#check:unused"]
     },
     "check:lint": {
       "dependsOn": ["^astro:sync", "^check:lint"]
     },
     "fix": {
-      "dependsOn": ["fix:lint", "//#fix:format"]
+      "dependsOn": ["fix:lint", "//#fix:format", "//#fix:unused"]
     },
     "fix:lint": {
       "dependsOn": ["^astro:sync", "^fix:lint"],
       "cache": false
     },
+    "//#check:unused": {},
     "//#check:format": {
       "inputs": [
         "**/*.{ts,tsx,js,jsx,mjs,css,md,json,astro}",
@@ -30,6 +31,9 @@
         "!**/dist/*",
         ".prettierignore"
       ]
+    },
+    "//#fix:unused": {
+      "cache": false
     },
     "//#fix:format": {
       "inputs": [
