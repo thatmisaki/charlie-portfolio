@@ -1,0 +1,22 @@
+{
+  "name": "@charlie-portfolio/common-utils",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "exports": {
+    "./*": "./src/*"
+  },
+  "scripts": {
+    "check:lint": "eslint .",
+    "fix:lint": "eslint --fix ."
+  },
+  "dependencies": {
+    "clsx": "catalog:",
+    "tailwind-merge": "catalog:"
+  },
+  "devDependencies": {
+    "@charlie-portfolio/config-eslint": "workspace:*",
+    "@charlie-portfolio/config-tsconfig": "workspace:*",
+    "eslint": "catalog:"
+  }
+}
