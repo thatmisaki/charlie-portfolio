@@ -1,4 +1,4 @@
-import "astro/astro-jsx";
+export {};
 
 declare global {
   namespace JSX {

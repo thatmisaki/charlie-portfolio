@@ -12,6 +12,7 @@
     "check": "turbo run check",
     "check:format": "prettier --check .",
     "check:lint": "turbo run check:lint",
+    "check:types": "turbo run check:types",
     "check:unused": "knip",
     "fix": "turbo run fix",
     "fix:format": "prettier --write .",

@@ -8,6 +8,7 @@
     "astro:sync": "astro sync",
     "build": "astro build",
     "check:lint": "eslint .",
+    "check:types": "astro check --noSync",
     "dev": "astro dev",
     "fix:lint": "eslint --fix .",
     "preview": "astro preview"
@@ -16,8 +17,9 @@
     "astro": "catalog:"
   },
   "devDependencies": {
+    "@astrojs/check": "catalog:",
     "@charlie-portfolio/common-collections": "workspace:*",
-    "@charlie-portfolio/common-ui": "workspace:*",
+    "@charlie-portfolio/common-types": "workspace:*",
     "@charlie-portfolio/config-eslint": "workspace:*",
     "@charlie-portfolio/config-tailwindcss": "workspace:*",
     "@charlie-portfolio/config-tsconfig": "workspace:*",

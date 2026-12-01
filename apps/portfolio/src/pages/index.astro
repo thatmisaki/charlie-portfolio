@@ -1,5 +1,5 @@
 ---
-import PageLayout from "@/layouts/PageLayout.astro";
----
+const base = import.meta.env.BASE_URL;
 
-<PageLayout />
+return Astro.redirect(`${base}gallery`);
+---

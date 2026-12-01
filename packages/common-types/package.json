@@ -1,0 +1,20 @@
+{
+  "name": "@charlie-portfolio/common-types",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/global.d.ts"
+    }
+  },
+  "scripts": {
+    "check:lint": "eslint .",
+    "fix:lint": "eslint --fix ."
+  },
+  "devDependencies": {
+    "@charlie-portfolio/config-eslint": "workspace:*",
+    "@charlie-portfolio/config-tsconfig": "workspace:*",
+    "eslint": "catalog:"
+  }
+}

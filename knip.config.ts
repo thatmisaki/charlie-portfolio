@@ -1,7 +1,7 @@
 import type { KnipConfig } from "knip";
 
 export default {
-  ignoreDependencies: ["@charlie-portfolio/config-tsconfig"],
+  ignoreDependencies: ["@charlie-portfolio/config-tsconfig", "@astrojs/check"],
   compilers: {
     css: (text: string) => {
       // Enable tracking TailwindCSS `@reference` imports.

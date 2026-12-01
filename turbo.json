@@ -2,7 +2,7 @@
   "$schema": "https://turborepo.dev/schema.json",
   "tasks": {
     "astro:sync": {
-      "dependsOn": ["^astro:sync"],
+      "dependsOn": ["check:types", "^astro:sync"],
       "outputs": [".astro/**"]
     },
     "build": {
@@ -13,13 +13,16 @@
       "dependsOn": ["check:lint", "//#check:format", "//#check:unused"]
     },
     "check:lint": {
-      "dependsOn": ["^astro:sync", "^check:lint"]
+      "dependsOn": ["astro:sync", "^check:lint"]
+    },
+    "check:types": {
+      "dependsOn": ["^check:types"]
     },
     "fix": {
       "dependsOn": ["fix:lint", "//#fix:format", "//#fix:unused"]
     },
     "fix:lint": {
-      "dependsOn": ["^astro:sync", "^fix:lint"],
+      "dependsOn": ["astro:sync", "^fix:lint"],
       "cache": false
     },
     "//#check:unused": {},
