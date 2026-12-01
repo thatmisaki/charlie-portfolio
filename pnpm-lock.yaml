@@ -281,9 +281,6 @@ importers:
       '@charlie-portfolio/common-ui':
         specifier: workspace:*
         version: link:../../packages/common-ui
-      '@charlie-portfolio/component-gallery':
-        specifier: workspace:*
-        version: link:../../packages/component-gallery
       '@charlie-portfolio/config-eslint':
         specifier: workspace:*
         version: link:../../packages/config-eslint
