@@ -1,1 +1,3 @@
-@import "@charlie-portfolio/config-tailwindcss";
+@import "@charlie-portfolio/common-styles";
+
+@source "@charlie-portfolio/common-ui";

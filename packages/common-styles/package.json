@@ -1,0 +1,13 @@
+{
+  "name": "@charlie-portfolio/common-styles",
+  "private": true,
+  "exports": {
+    ".": "./src/index.css"
+  },
+  "devDependencies": {
+    "@charlie-portfolio/config-tailwindcss": "workspace:*"
+  },
+  "peerDependencies": {
+    "tailwindcss": "catalog:"
+  }
+}
