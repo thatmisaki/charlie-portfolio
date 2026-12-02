@@ -3,6 +3,11 @@
   "private": true,
   "version": "0.0.1",
   "type": "module",
+  "imports": {
+    "#components/*": "./src/components/*",
+    "#layouts/*": "./src/layouts/*",
+    "#styles/*": "./src/styles/*"
+  },
   "scripts": {
     "astro": "astro",
     "astro:sync": "astro sync",

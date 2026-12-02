@@ -1,28 +1,17 @@
 ---
-import "@/styles/global.css";
+import "#styles/global.css";
 
-const base = import.meta.env.BASE_URL;
+import BodyLayout from "@charlie-portfolio/common-ui/layouts/BodyLayout.astro";
+import PageLayout from "@charlie-portfolio/common-ui/layouts/PageLayout.astro";
+import MainLayout from "@charlie-portfolio/common-ui/layouts/MainLayout.astro";
 ---
 
-<!doctype html>
-<html lang="en" class="group/root flex min-h-screen flex-col overscroll-y-none">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
-    <link rel="icon" href=`${base}favicon.svg` type="image/svg+xml" />
-    <link rel="icon" href=`${base}favicon.ico` />
-    <meta name="generator" content={Astro.generator} />
+<PageLayout>
+  <BodyLayout>
+    <MainLayout>
+      <slot name="main" />
+    </MainLayout>
 
-    <title>Charlie Riback</title>
-
-    <script is:inline>
-      document.documentElement.dataset.script = "enabled";
-    </script>
-  </head>
-
-  <body
-    class="container mx-auto flex flex-1 flex-col gap-8 bg-slate-900 p-8 2xl:max-w-7xl"
-  >
-    <slot />
-  </body>
-</html>
+    <slot name="foot" />
+  </BodyLayout>
+</PageLayout>

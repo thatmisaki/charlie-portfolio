@@ -10,13 +10,19 @@ import { getEntries, getEntry } from "astro:content";
 
 import { GALLERY_NAMES } from "@charlie-portfolio/common-collections/constants/index.ts";
 
-import PageLayout from "@/layouts/PageLayout.astro";
+import PageLayout from "#layouts/PageLayout.astro";
+
+import GalleryItem from "#components/GalleryItem.astro";
+
+import Gallery from "@charlie-portfolio/common-ui/components/Gallery.astro";
+
+import Overlay from "@charlie-portfolio/common-ui/components/Overlay.astro";
 
 export interface Params {
   gallery: GalleryName;
 }
 
-export interface Props {
+interface Props {
   images: readonly ImageMeta[];
 }
 
@@ -46,7 +52,13 @@ export const getStaticPaths = (async () => {
 
 const { gallery: _gallery } = Astro.params;
 
-const { images: _images } = Astro.props;
+const { images } = Astro.props;
 ---
 
-<PageLayout />
+<PageLayout>
+  <Gallery id="gallery" slot="main">
+    {images.map((image) => <GalleryItem image={image} />)}
+  </Gallery>
+
+  <Overlay id="overlay" slot="foot" />
+</PageLayout>

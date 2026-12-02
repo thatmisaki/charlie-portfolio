@@ -1,0 +1,29 @@
+---
+import type { ImageMeta } from "@charlie-portfolio/common-collections/types/index.ts";
+
+import { Image } from "astro:assets";
+
+interface Props {
+  image: ImageMeta;
+}
+
+const { image } = Astro.props;
+---
+
+<a href={image.asset.src} data-role="gallery-item" data-src={image.title}>
+  <Image src={image.asset} alt={image.title} />
+</a>
+
+<style is:global>
+  @reference "@charlie-portfolio/common-styles";
+
+  @layer components {
+    a[data-role="gallery-item"] {
+      @apply overflow-hidden not-supports-grid-lanes:aspect-square;
+
+      img {
+        @apply size-full object-cover hover:scale-105 motion-safe:transition-transform motion-safe:delay-100;
+      }
+    }
+  }
+</style>

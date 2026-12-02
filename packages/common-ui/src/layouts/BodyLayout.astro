@@ -1,0 +1,21 @@
+---
+import type { HTMLAttributes } from "astro/types";
+
+export interface Props extends HTMLAttributes<"body"> {}
+
+const props = Astro.props;
+---
+
+<body {...props}>
+  <slot />
+</body>
+
+<style is:global>
+  @reference "@charlie-portfolio/common-styles";
+
+  @layer components {
+    body {
+      @apply p-lg gap-lg container mx-auto flex flex-1 flex-col bg-slate-900 2xl:max-w-7xl;
+    }
+  }
+</style>

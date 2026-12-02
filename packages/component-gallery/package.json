@@ -1,0 +1,32 @@
+{
+  "name": "@charlie-portfolio/component-gallery",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "exports": {
+    "./*": "./src/*"
+  },
+  "imports": {
+    "#scripts/*": "./src/scripts/*"
+  },
+  "scripts": {
+    "astro": "astro",
+    "astro:sync": "astro sync",
+    "build": "astro build",
+    "check:lint": "eslint .",
+    "check:types": "astro check --noSync",
+    "fix:lint": "eslint --fix ."
+  },
+  "devDependencies": {
+    "@astrojs/check": "catalog:",
+    "@charlie-portfolio/common-styles": "workspace:*",
+    "@charlie-portfolio/common-types": "workspace:*",
+    "@charlie-portfolio/config-eslint": "workspace:*",
+    "@charlie-portfolio/config-tsconfig": "workspace:*",
+    "eslint": "catalog:"
+  },
+  "peerDependencies": {
+    "astro": "catalog:",
+    "tailwindcss": "catalog:"
+  }
+}

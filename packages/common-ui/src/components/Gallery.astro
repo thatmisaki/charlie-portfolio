@@ -1,0 +1,13 @@
+---
+import Gallery from "@charlie-portfolio/component-gallery/components/Gallery.astro";
+
+export interface Props {
+  id?: string;
+}
+
+const props = Astro.props;
+---
+
+<Gallery {...props} class="gap-md grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+  <slot />
+</Gallery>

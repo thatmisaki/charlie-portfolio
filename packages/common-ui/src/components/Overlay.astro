@@ -1,5 +1,11 @@
 ---
+export interface Props {
+  id?: string;
+}
 
+const props = Astro.props;
 ---
 
-<slot />
+<dialog {...props} data-role="overlay">
+  <slot />
+</dialog>

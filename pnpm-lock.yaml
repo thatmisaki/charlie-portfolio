@@ -359,6 +359,9 @@ importers:
       '@charlie-portfolio/common-types':
         specifier: workspace:*
         version: link:../common-types
+      '@charlie-portfolio/component-gallery':
+        specifier: workspace:*
+        version: link:../component-gallery
       '@charlie-portfolio/config-eslint':
         specifier: workspace:*
         version: link:../config-eslint

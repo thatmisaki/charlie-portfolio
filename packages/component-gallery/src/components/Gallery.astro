@@ -1,0 +1,27 @@
+---
+import type { HTMLAttributes } from "astro/types";
+
+export interface Props extends HTMLAttributes<"div"> {}
+
+const props = Astro.props;
+---
+
+<image-gallery {...props}>
+  <slot />
+</image-gallery>
+
+<style is:global>
+  @reference "@charlie-portfolio/common-styles";
+
+  @layer components {
+    image-gallery {
+      @apply grid supports-grid-lanes:grid-lanes;
+    }
+  }
+</style>
+
+<script>
+  import GalleryElement from "#scripts/Gallery.ts";
+
+  window.customElements.define("image-gallery", GalleryElement);
+</script>

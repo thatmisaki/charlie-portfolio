@@ -26,7 +26,7 @@ const scriptBodies = (text: string) => {
 const css = (text: string) => {
   const cleanText = text.replace(/\/\*[\s\S]*?\*\//g, "");
   const matches = cleanText.matchAll(
-    /@(?:import|config|source|plugin|reference)\s+['"]([^'"]+)['"][^;]*;/g,
+    /@(?:import|config|plugin|reference)\s+['"]([^'"]+)['"][^;]*;/g,
   );
   return Array.from(matches, ([, match]) => `import "${match}";`).join("\n");
 };

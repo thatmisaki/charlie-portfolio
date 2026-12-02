@@ -1,12 +1,6 @@
 {
   "extends": "@charlie-portfolio/config-tsconfig",
 
-  "compilerOptions": {
-    "paths": {
-      "@/*": ["./src/*"]
-    }
-  },
-
   "include": [".astro/types.d.ts", "**/*"],
   "exclude": ["dist", "node_modules"]
 }

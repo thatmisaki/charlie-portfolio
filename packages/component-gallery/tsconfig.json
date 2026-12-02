@@ -1,0 +1,6 @@
+{
+  "extends": "@charlie-portfolio/config-tsconfig",
+
+  "include": [".astro/types.d.ts", "**/*"],
+  "exclude": ["dist", "node_modules"]
+}

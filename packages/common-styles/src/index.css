@@ -1,1 +1,17 @@
 @import "@charlie-portfolio/config-tailwindcss";
+
+@custom-variant supports-grid-lanes {
+  @supports (display: grid-lanes) {
+    @slot;
+  }
+}
+
+@theme {
+  --spacing-lg: --spacing(8);
+  --spacing-md: --spacing(4);
+  --spacing-sm: --spacing(2);
+}
+
+@utility grid-lanes {
+  display: grid-lanes;
+}

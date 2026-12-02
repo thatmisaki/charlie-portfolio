@@ -6,6 +6,9 @@
   "exports": {
     "./*": "./src/*"
   },
+  "imports": {
+    "#constants": "./src/constants/index.ts"
+  },
   "scripts": {
     "astro": "astro",
     "astro:sync": "astro sync",

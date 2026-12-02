@@ -1,6 +1,6 @@
 import type { ImageMetadata } from "astro";
 
-import type { GALLERY_NAMES } from "@/constants";
+import type { GALLERY_NAMES } from "#constants";
 
 export type GalleryName = (typeof GALLERY_NAMES)[number];
 
