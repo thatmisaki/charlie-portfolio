@@ -19,7 +19,6 @@
   },
   "devDependencies": {
     "@astrojs/check": "catalog:",
-    "@charlie-portfolio/common-styles": "workspace:*",
     "@charlie-portfolio/common-types": "workspace:*",
     "@charlie-portfolio/config-eslint": "workspace:*",
     "@charlie-portfolio/config-tsconfig": "workspace:*",

@@ -14,9 +14,13 @@ import PageLayout from "#layouts/PageLayout.astro";
 
 import GalleryItem from "#components/GalleryItem.astro";
 
+import PreviewItem from "#components/PreviewItem.astro";
+
+import Lightbox from "@charlie-portfolio/common-ui/components/Lightbox.astro";
+
 import Gallery from "@charlie-portfolio/common-ui/components/Gallery.astro";
 
-import Overlay from "@charlie-portfolio/common-ui/components/Overlay.astro";
+import Preview from "@charlie-portfolio/common-ui/components/Preview.astro";
 
 export interface Params {
   gallery: GalleryName;
@@ -56,9 +60,21 @@ const { images } = Astro.props;
 ---
 
 <PageLayout>
-  <Gallery id="gallery" slot="main">
-    {images.map((image) => <GalleryItem image={image} />)}
-  </Gallery>
+  <Fragment slot="main-content">
+    <Gallery id="gallery">
+      {images.map((image) => <GalleryItem image={image} />)}
+    </Gallery>
+  </Fragment>
 
-  <Overlay id="overlay" slot="foot" />
+  <Fragment slot="post-content">
+    <Lightbox id="lightbox">
+      <Preview id="preview">
+        {images.map((image) => <PreviewItem image={image} />)}
+      </Preview>
+    </Lightbox>
+  </Fragment>
 </PageLayout>
+
+<script>
+  (document.getElementById("lightbox")! as HTMLDialogElement).showModal();
+</script>

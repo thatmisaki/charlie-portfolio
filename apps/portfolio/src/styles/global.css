@@ -1,4 +1,5 @@
 @import "@charlie-portfolio/common-styles";
 
 @source "../../../../packages/common-ui/**/*.{jsx,tsx,astro}";
+@source "../../../../packages/component-carousel/**/*.{jsx,tsx,astro}";
 @source "../../../../packages/component-gallery/**/*.{jsx,tsx,astro}";

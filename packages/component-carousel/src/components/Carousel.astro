@@ -1,0 +1,21 @@
+---
+import type { HTMLAttributes } from "astro/types";
+
+export interface Props extends HTMLAttributes<"div"> {}
+
+const props = Astro.props;
+---
+
+<image-carousel {...props}>
+  <slot />
+</image-carousel>
+
+<style is:global>
+  @reference "@charlie-portfolio/config-tailwindcss";
+</style>
+
+<script>
+  import CarouselElement from "#scripts/Carousel.ts";
+
+  window.customElements.define("image-carousel", CarouselElement);
+</script>

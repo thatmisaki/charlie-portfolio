@@ -1,17 +1,32 @@
 @import "@charlie-portfolio/config-tailwindcss";
 
-@custom-variant supports-grid-lanes {
-  @supports (display: grid-lanes) {
-    @slot;
-  }
-}
-
 @theme {
   --spacing-lg: --spacing(8);
   --spacing-md: --spacing(4);
   --spacing-sm: --spacing(2);
 }
 
-@utility grid-lanes {
-  display: grid-lanes;
+@layer base {
+  body {
+    @apply text-slate-300;
+  }
+
+  dialog {
+    color: inherit;
+  }
+}
+
+@layer components {
+  dialog {
+    @apply fixed inset-0 m-auto max-h-screen max-w-screen bg-transparent backdrop:bg-slate-900/90;
+  }
+
+  dialog,
+  dialog::backdrop {
+    @apply overflow-hidden overscroll-y-none;
+  }
+
+  button {
+    @apply min-h-11 min-w-11 cursor-pointer transition-colors hover:text-slate-200;
+  }
 }

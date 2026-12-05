@@ -8,6 +8,6 @@ import { twMerge } from "tailwind-merge";
  *
  * @returns the combined CSS class string.
  */
-export function cn(...inputs: ClassValue[]): string {
+export default function cn(...inputs: ClassValue[]): string {
   return twMerge(clsx(inputs));
 }

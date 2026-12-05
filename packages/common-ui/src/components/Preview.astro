@@ -1,0 +1,44 @@
+---
+import type { HTMLAttributes } from "astro/types";
+
+import Carousel from "@charlie-portfolio/component-carousel/components/Carousel.astro";
+
+import CarouselButton from "@charlie-portfolio/component-carousel/components/CarouselButton.astro";
+
+import CarouselTrack from "@charlie-portfolio/component-carousel/components/CarouselTrack.astro";
+
+export interface Props extends HTMLAttributes<"div"> {}
+
+const props = Astro.props;
+---
+
+<Carousel data-role="preview" {...props}>
+  <CarouselButton prev>Prev</CarouselButton>
+  <CarouselButton next>Next</CarouselButton>
+
+  <CarouselTrack>
+    <slot />
+  </CarouselTrack>
+</Carousel>
+
+<style is:global>
+  @reference "@charlie-portfolio/common-styles";
+
+  @layer components {
+    image-carousel[data-role="preview"] {
+      @apply gap-md flex flex-1 flex-row;
+
+      > button[data-slot="carousel-prev"] {
+        @apply -order-1 flex-1;
+      }
+
+      > button[data-slot="carousel-next"] {
+        @apply order-1 flex-1;
+      }
+
+      ul[data-slot="carousel-track"] {
+        @apply grid grid-cols-1 grid-rows-1;
+      }
+    }
+  }
+</style>

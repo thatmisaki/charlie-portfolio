@@ -1,0 +1,18 @@
+---
+import type { ImageMeta } from "@charlie-portfolio/common-collections/types/index.ts";
+
+import { Image } from "astro:assets";
+
+import PreviewItem from "@charlie-portfolio/common-ui/components/PreviewItem.astro";
+
+interface Props {
+  image: ImageMeta;
+}
+
+const { image } = Astro.props;
+---
+
+<PreviewItem data-src={image.title}>
+  <Image src={image.asset} alt={image.title} />
+  <Fragment slot="caption">{image.title}</Fragment>
+</PreviewItem>

@@ -1,0 +1,11 @@
+---
+import type { HTMLAttributes } from "astro/types";
+
+export interface Props extends HTMLAttributes<"li"> {}
+
+const props = Astro.props;
+---
+
+<li {...props}>
+  <slot />
+</li>

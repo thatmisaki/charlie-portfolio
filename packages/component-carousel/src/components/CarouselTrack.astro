@@ -1,0 +1,11 @@
+---
+import type { HTMLAttributes } from "astro/types";
+
+export interface Props extends HTMLAttributes<"ul"> {}
+
+const props = Astro.props;
+---
+
+<ul data-slot="carousel-track" {...props}>
+  <slot />
+</ul>

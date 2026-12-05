@@ -1,0 +1,40 @@
+---
+import type { HTMLAttributes } from "astro/types";
+
+import uniqueId from "@charlie-portfolio/common-utils/unique-id.ts";
+
+export interface Props extends Omit<HTMLAttributes<"dialog">, "open"> {}
+
+const { id = uniqueId(Astro.locals, "lightbox"), ...props } = Astro.props;
+---
+
+<dialog id={id} data-role="lightbox" {...props}>
+  <button
+    type="button"
+    data-role="lightbox-close"
+    commandfor={id}
+    command="close"
+  >
+    Close
+  </button>
+
+  <slot />
+</dialog>
+
+<style is:global>
+  @reference "@charlie-portfolio/common-styles";
+
+  @layer components {
+    dialog[data-role="lightbox"] {
+      @apply size-full flex-col gap-2 p-3 open:flex;
+
+      button[data-role="lightbox-close"] {
+        @apply relative ml-auto min-h-auto min-w-auto after:absolute;
+
+        &::after {
+          @apply top-[50%] left-[50%] min-h-11 min-w-11 -translate-[50%];
+        }
+      }
+    }
+  }
+</style>

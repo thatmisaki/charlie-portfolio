@@ -359,6 +359,12 @@ importers:
       '@charlie-portfolio/common-types':
         specifier: workspace:*
         version: link:../common-types
+      '@charlie-portfolio/common-utils':
+        specifier: workspace:*
+        version: link:../common-utils
+      '@charlie-portfolio/component-carousel':
+        specifier: workspace:*
+        version: link:../component-carousel
       '@charlie-portfolio/component-gallery':
         specifier: workspace:*
         version: link:../component-gallery
@@ -391,6 +397,31 @@ importers:
         specifier: 'catalog:'
         version: 10.15.0(jiti@2.7.0)
 
+  packages/component-carousel:
+    dependencies:
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.13(@types/node@26.6.6)(jiti@2.7.0)(yaml@2.9.1)
+      tailwindcss:
+        specifier: 'catalog:'
+        version: 4.3.5
+    devDependencies:
+      '@astrojs/check':
+        specifier: 'catalog:'
+        version: 0.9.12(prettier-plugin-astro@0.14.1)(prettier@3.9.10)(typescript@6.0.3)
+      '@charlie-portfolio/common-types':
+        specifier: workspace:*
+        version: link:../common-types
+      '@charlie-portfolio/config-eslint':
+        specifier: workspace:*
+        version: link:../config-eslint
+      '@charlie-portfolio/config-tsconfig':
+        specifier: workspace:*
+        version: link:../config-tsconfig
+      eslint:
+        specifier: 'catalog:'
+        version: 10.15.0(jiti@2.7.0)
+
   packages/component-gallery:
     dependencies:
       astro:
@@ -403,9 +434,6 @@ importers:
       '@astrojs/check':
         specifier: 'catalog:'
         version: 0.9.12(prettier-plugin-astro@0.14.1)(prettier@3.9.10)(typescript@6.0.3)
-      '@charlie-portfolio/common-styles':
-        specifier: workspace:*
-        version: link:../common-styles
       '@charlie-portfolio/common-types':
         specifier: workspace:*
         version: link:../common-types
