@@ -76,7 +76,11 @@ const { images } = Astro.props;
 
   <Fragment slot="post-content">
     <Lightbox id="lightbox" icons={{ close: "#icon-close" }}>
-      <Preview id="preview" icons={{ prev: "#icon-prev", next: "#icon-next" }}>
+      <Preview
+        id="preview"
+        icons={{ prev: "#icon-prev", next: "#icon-next" }}
+        cycle
+      >
         {images.map((image) => <PreviewItem image={image} />)}
       </Preview>
     </Lightbox>
@@ -84,5 +88,60 @@ const { images } = Astro.props;
 </PageLayout>
 
 <script>
-  (document.getElementById("lightbox")! as HTMLDialogElement).showModal();
+  import CarouselElement from "@charlie-portfolio/component-carousel/scripts/Carousel.ts";
+
+  // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+  const lightbox = document.getElementById("lightbox")! as HTMLDialogElement;
+
+  // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+  const gallery = document.getElementById("gallery")!;
+
+  // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+  const preview = document.getElementById("preview")! as CarouselElement;
+
+  // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+  const carouselTrack = preview.querySelector<HTMLElement>(
+    '[data-slot="carousel-track"]',
+  )!;
+
+  for (const item of gallery.querySelectorAll<HTMLAnchorElement>(
+    'a[data-role="gallery-item"]',
+  )) {
+    item.addEventListener("keyup", (event) => {
+      if (event.key !== " ") return;
+
+      event.preventDefault();
+
+      item.click();
+    });
+
+    item.setAttribute("role", "button");
+  }
+
+  gallery.addEventListener("click", (event) => {
+    if (event.shiftKey || event.metaKey || event.ctrlKey || event.button !== 0)
+      return;
+
+    if (!(event.target instanceof HTMLElement)) return;
+
+    const item = event.target.closest<HTMLElement>(
+      'a[data-role="gallery-item"]',
+    );
+
+    if (item == null || item.dataset.src == null) return;
+
+    const src = item.dataset.src;
+
+    const index = [...carouselTrack.children]
+      .filter((elem) => elem instanceof HTMLElement)
+      .findIndex((item) => item.dataset.src === src);
+
+    if (index < 0) return;
+
+    event.preventDefault();
+
+    preview.select(index);
+
+    lightbox.showModal();
+  });
 </script>

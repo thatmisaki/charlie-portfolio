@@ -15,6 +15,7 @@ export type Icons = Record<IconName & ("prev" | "next"), string>;
 
 export interface Props extends HTMLAttributes<"div"> {
   icons?: Partial<Icons>;
+  cycle?: true;
 }
 
 const { icons = {}, ...props } = Astro.props;
@@ -71,7 +72,7 @@ const { icons = {}, ...props } = Astro.props;
       }
 
       > button[data-slot="carousel-prev"] {
-        @apply -order-1 after:left-0;
+        @apply -order-1 not-data-has-prev:invisible after:left-0;
 
         > svg {
           @apply mr-auto;
@@ -79,7 +80,7 @@ const { icons = {}, ...props } = Astro.props;
       }
 
       > button[data-slot="carousel-next"] {
-        @apply order-1 after:right-0;
+        @apply order-1 not-data-has-next:invisible after:right-0;
 
         > svg {
           @apply ml-auto;

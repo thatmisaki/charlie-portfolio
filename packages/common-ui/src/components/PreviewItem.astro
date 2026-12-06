@@ -23,7 +23,7 @@ const props = Astro.props;
 
   @layer components {
     image-carousel[data-role="preview"] ul[data-slot="carousel-track"] > li {
-      @apply grid transition-opacity [grid-area:1/1] not-data-selected:opacity-0;
+      @apply grid transition-opacity [grid-area:1/1] not-data-selected:invisible not-data-selected:opacity-0;
 
       > figure[data-role="preview-card"] {
         @apply grid min-h-0 grid-rows-[1fr_auto] gap-2;
