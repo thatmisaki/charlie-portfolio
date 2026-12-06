@@ -1,0 +1,47 @@
+---
+import type { HTMLAttributes } from "astro/types";
+
+import type { IconName } from "#types";
+
+import {
+  ICON_LICENSES,
+  ICON_PATHS,
+  ICON_PROPS,
+  LICENSE_STRINGS,
+} from "#constants";
+
+export type Props =
+  | ({ use: string; name?: never; symbol?: never } & HTMLAttributes<"use">)
+  | ({ use?: never; name: IconName; symbol?: never } & HTMLAttributes<"svg">)
+  | ({ use?: never; name: IconName; symbol: true } & HTMLAttributes<"symbol">);
+
+const { use, name, symbol, ...props } = Astro.props;
+
+const licenseString =
+  name == undefined ? null : LICENSE_STRINGS[ICON_LICENSES[name]];
+---
+
+{
+  use != undefined ? (
+    <use href={use} {...props} />
+  ) : symbol === true ? (
+    <symbol fill="currentColor" {...ICON_PROPS[name]} {...props}>
+      {licenseString != null && (
+        <Fragment set:html={`<!--${licenseString}-->`} />
+      )}
+      <path d={ICON_PATHS[name]} />
+    </symbol>
+  ) : (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="currentColor"
+      {...ICON_PROPS[name]}
+      {...props}
+    >
+      {licenseString != null && (
+        <Fragment set:html={`<!--${licenseString}-->`} />
+      )}
+      <path d={ICON_PATHS[name]} />
+    </svg>
+  )
+}

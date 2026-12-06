@@ -1,20 +1,49 @@
 ---
 import type { HTMLAttributes } from "astro/types";
 
+import type { IconName } from "@charlie-portfolio/common-icons/types/index.ts";
+
+import Icon from "@charlie-portfolio/common-icons/components/Icon.astro";
+
 import Carousel from "@charlie-portfolio/component-carousel/components/Carousel.astro";
 
 import CarouselButton from "@charlie-portfolio/component-carousel/components/CarouselButton.astro";
 
 import CarouselTrack from "@charlie-portfolio/component-carousel/components/CarouselTrack.astro";
 
-export interface Props extends HTMLAttributes<"div"> {}
+export type Icons = Record<IconName & ("prev" | "next"), string>;
 
-const props = Astro.props;
+export interface Props extends HTMLAttributes<"div"> {
+  icons?: Partial<Icons>;
+}
+
+const { icons = {}, ...props } = Astro.props;
 ---
 
 <Carousel data-role="preview" {...props}>
-  <CarouselButton prev>Prev</CarouselButton>
-  <CarouselButton next>Next</CarouselButton>
+  <CarouselButton prev>
+    {
+      icons.prev != undefined ? (
+        <svg>
+          <Icon use={icons.prev} />
+        </svg>
+      ) : (
+        <Icon name="prev" />
+      )
+    }
+  </CarouselButton>
+
+  <CarouselButton next>
+    {
+      icons.next != undefined ? (
+        <svg>
+          <Icon use={icons.next} />
+        </svg>
+      ) : (
+        <Icon name="next" />
+      )
+    }
+  </CarouselButton>
 
   <CarouselTrack>
     <slot />
@@ -28,12 +57,33 @@ const props = Astro.props;
     image-carousel[data-role="preview"] {
       @apply gap-md flex flex-1 flex-row;
 
+      > button[data-slot="carousel-prev"],
+      > button[data-slot="carousel-next"] {
+        @apply relative z-1 flex-1 after:absolute;
+
+        > svg {
+          @apply pointer-events-none size-6;
+        }
+
+        &::after {
+          @apply inset-y-0 w-[20vw] min-w-full;
+        }
+      }
+
       > button[data-slot="carousel-prev"] {
-        @apply -order-1 flex-1;
+        @apply -order-1 after:left-0;
+
+        > svg {
+          @apply mr-auto;
+        }
       }
 
       > button[data-slot="carousel-next"] {
-        @apply order-1 flex-1;
+        @apply order-1 after:right-0;
+
+        > svg {
+          @apply ml-auto;
+        }
       }
 
       ul[data-slot="carousel-track"] {

@@ -4,10 +4,18 @@ import "#styles/global.css";
 import BodyLayout from "@charlie-portfolio/common-ui/layouts/BodyLayout.astro";
 import PageLayout from "@charlie-portfolio/common-ui/layouts/PageLayout.astro";
 import MainLayout from "@charlie-portfolio/common-ui/layouts/MainLayout.astro";
+
+import Icon from "@charlie-portfolio/common-icons/components/Icon.astro";
 ---
 
 <PageLayout>
   <BodyLayout>
+    <svg xmlns="http://www.w3.org/2000/svg" class="hidden">
+      <Icon symbol id="icon-twitter" name="twitter" />
+
+      <slot name="icons" />
+    </svg>
+
     <MainLayout>
       <slot name="main-content" />
     </MainLayout>

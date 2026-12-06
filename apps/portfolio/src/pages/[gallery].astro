@@ -16,6 +16,8 @@ import GalleryItem from "#components/GalleryItem.astro";
 
 import PreviewItem from "#components/PreviewItem.astro";
 
+import Icon from "@charlie-portfolio/common-icons/components/Icon.astro";
+
 import Lightbox from "@charlie-portfolio/common-ui/components/Lightbox.astro";
 
 import Gallery from "@charlie-portfolio/common-ui/components/Gallery.astro";
@@ -60,6 +62,12 @@ const { images } = Astro.props;
 ---
 
 <PageLayout>
+  <Fragment slot="icons">
+    <Icon symbol id="icon-close" name="close" />
+    <Icon symbol id="icon-prev" name="prev" />
+    <Icon symbol id="icon-next" name="next" />
+  </Fragment>
+
   <Fragment slot="main-content">
     <Gallery id="gallery">
       {images.map((image) => <GalleryItem image={image} />)}
@@ -67,8 +75,8 @@ const { images } = Astro.props;
   </Fragment>
 
   <Fragment slot="post-content">
-    <Lightbox id="lightbox">
-      <Preview id="preview">
+    <Lightbox id="lightbox" icons={{ close: "#icon-close" }}>
+      <Preview id="preview" icons={{ prev: "#icon-prev", next: "#icon-next" }}>
         {images.map((image) => <PreviewItem image={image} />)}
       </Preview>
     </Lightbox>

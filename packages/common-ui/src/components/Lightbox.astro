@@ -1,11 +1,23 @@
 ---
 import type { HTMLAttributes } from "astro/types";
 
+import type { IconName } from "@charlie-portfolio/common-icons/types/index.ts";
+
+import Icon from "@charlie-portfolio/common-icons/components/Icon.astro";
+
 import uniqueId from "@charlie-portfolio/common-utils/unique-id.ts";
 
-export interface Props extends Omit<HTMLAttributes<"dialog">, "open"> {}
+export type Icons = Record<IconName & "close", string>;
 
-const { id = uniqueId(Astro.locals, "lightbox"), ...props } = Astro.props;
+export interface Props extends Omit<HTMLAttributes<"dialog">, "open"> {
+  icons?: Partial<Icons>;
+}
+
+const {
+  id = uniqueId(Astro.locals, "lightbox"),
+  icons = {},
+  ...props
+} = Astro.props;
 ---
 
 <dialog id={id} data-role="lightbox" {...props}>
@@ -15,7 +27,15 @@ const { id = uniqueId(Astro.locals, "lightbox"), ...props } = Astro.props;
     commandfor={id}
     command="close"
   >
-    Close
+    {
+      icons.close != undefined ? (
+        <svg class="size-6">
+          <Icon use={icons.close} />
+        </svg>
+      ) : (
+        <Icon class="size-6" name="close" />
+      )
+    }
   </button>
 
   <slot />

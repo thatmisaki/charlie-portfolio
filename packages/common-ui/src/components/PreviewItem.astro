@@ -22,14 +22,18 @@ const props = Astro.props;
   @reference "@charlie-portfolio/common-styles";
 
   @layer components {
-    image-carousel[data-role="preview"] > ul[data-slot="carousel-track"] > li {
-      @apply grid [grid-area:1/1];
+    image-carousel[data-role="preview"] ul[data-slot="carousel-track"] > li {
+      @apply grid transition-opacity [grid-area:1/1] not-data-selected:opacity-0;
 
       > figure[data-role="preview-card"] {
         @apply grid min-h-0 grid-rows-[1fr_auto] gap-2;
 
         img {
           @apply mx-auto h-full min-h-0 w-auto object-contain;
+        }
+
+        > figcaption {
+          @apply text-lg italic;
         }
       }
     }

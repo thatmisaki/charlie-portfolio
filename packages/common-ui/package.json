@@ -16,6 +16,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "catalog:",
+    "@charlie-portfolio/common-icons": "workspace:*",
     "@charlie-portfolio/common-styles": "workspace:*",
     "@charlie-portfolio/common-types": "workspace:*",
     "@charlie-portfolio/common-utils": "workspace:*",
