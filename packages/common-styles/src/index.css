@@ -27,6 +27,11 @@
   }
 
   button {
-    @apply min-h-11 min-w-11 cursor-pointer transition-colors hover:text-slate-200;
+    @apply min-h-11 min-w-11 cursor-pointer;
+  }
+
+  a,
+  button {
+    @apply transition-colors hover:text-slate-200;
   }
 }

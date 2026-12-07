@@ -56,12 +56,12 @@ export const getStaticPaths = (async () => {
   );
 }) satisfies GetStaticPaths;
 
-const { gallery: _gallery } = Astro.params;
+const { gallery } = Astro.params;
 
 const { images } = Astro.props;
 ---
 
-<PageLayout>
+<PageLayout page={gallery}>
   <Fragment slot="icons">
     <Icon symbol id="icon-close" name="close" />
     <Icon symbol id="icon-prev" name="prev" />
@@ -70,7 +70,11 @@ const { images } = Astro.props;
 
   <Fragment slot="main-content">
     <Gallery id="gallery">
-      {images.map((image) => <GalleryItem image={image} />)}
+      {
+        images.map((image, idx) => (
+          <GalleryItem image={image} {...(idx < 6 && { loading: "eager" })} />
+        ))
+      }
     </Gallery>
   </Fragment>
 

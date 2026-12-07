@@ -1,0 +1,33 @@
+---
+
+---
+
+<footer data-role="site-footer">
+  <a href="mailto:charlieriback@gmail.com">charlieriback@gmail.com</a>
+
+  <small>Copyright @ 2026</small>
+
+  <slot />
+</footer>
+
+<style is:global>
+  @reference "@charlie-portfolio/common-styles";
+
+  @layer components {
+    footer[data-role="site-footer"] {
+      @apply grid grid-cols-[1fr_auto_1fr] items-center gap-8;
+
+      > :first-child {
+        @apply mr-auto;
+      }
+
+      > :nth-child(2) {
+        @apply text-base;
+      }
+
+      > :last-child {
+        @apply ml-auto;
+      }
+    }
+  }
+</style>

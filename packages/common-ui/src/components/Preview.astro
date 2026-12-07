@@ -60,14 +60,14 @@ const { icons = {}, ...props } = Astro.props;
 
       > button[data-slot="carousel-prev"],
       > button[data-slot="carousel-next"] {
-        @apply relative z-1 flex-1 after:absolute;
+        @apply relative z-1 flex-1 text-slate-700 after:absolute hover:text-slate-200 focus-visible:text-slate-200 focus-visible:outline-none;
 
         > svg {
           @apply pointer-events-none size-6;
         }
 
         &::after {
-          @apply inset-y-0 w-[20vw] min-w-full;
+          @apply inset-y-0 w-[40vw] min-w-full lg:w-[20vw];
         }
       }
 

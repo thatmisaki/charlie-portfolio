@@ -1,0 +1,47 @@
+---
+import type { HTMLAttributes } from "astro/types";
+
+import type { ContactName } from "#types";
+
+import type { IconName } from "@charlie-portfolio/common-icons/types/index.ts";
+
+import { CONTACT_NAMES, CONTACT_LINKS } from "#constants";
+
+import Icon from "@charlie-portfolio/common-icons/components/Icon.astro";
+
+export type Icons = Record<IconName & ContactName, string>;
+
+export interface Props extends HTMLAttributes<"ul"> {
+  icons?: Partial<Icons>;
+}
+
+const { icons = {}, ...props } = Astro.props;
+---
+
+<ul data-role="contacts" {...props}>
+  {
+    CONTACT_NAMES.map((contact) => (
+      <li>
+        <a href={CONTACT_LINKS[contact]} aria-label={contact}>
+          {icons[contact] != undefined ? (
+            <svg class="size-7">
+              <Icon use={icons[contact]} />
+            </svg>
+          ) : (
+            <Icon class="size-7" name={contact} />
+          )}
+        </a>
+      </li>
+    ))
+  }
+</ul>
+
+<style is:global>
+  @reference "@charlie-portfolio/common-styles";
+
+  @layer components {
+    ul[data-role="contacts"] {
+      @apply flex flex-row gap-2;
+    }
+  }
+</style>

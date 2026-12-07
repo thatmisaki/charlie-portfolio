@@ -1,0 +1,23 @@
+---
+
+---
+
+<header data-role="site-header">
+  <span>Charlie Riback</span>
+
+  <slot />
+</header>
+
+<style is:global>
+  @reference "@charlie-portfolio/common-styles";
+
+  @layer components {
+    header[data-role="site-header"] {
+      @apply flex flex-row items-center justify-between gap-8;
+
+      > span:first-child {
+        @apply text-3xl font-bold;
+      }
+    }
+  }
+</style>

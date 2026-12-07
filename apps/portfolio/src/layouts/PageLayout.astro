@@ -1,24 +1,64 @@
 ---
 import "#styles/global.css";
 
+import type { GalleryName } from "@charlie-portfolio/common-collections/types/index.ts";
+
 import BodyLayout from "@charlie-portfolio/common-ui/layouts/BodyLayout.astro";
 import PageLayout from "@charlie-portfolio/common-ui/layouts/PageLayout.astro";
 import MainLayout from "@charlie-portfolio/common-ui/layouts/MainLayout.astro";
 
+import Header from "@charlie-portfolio/common-ui/components/Header.astro";
+import Footer from "@charlie-portfolio/common-ui/components/Footer.astro";
+
+import NavigationList from "@charlie-portfolio/common-ui/components/NavigationList.astro";
+import ContactList from "@charlie-portfolio/common-ui/components/ContactList.astro";
+
+import SymbolAtlas from "@charlie-portfolio/common-ui/components/SymbolAtlas.astro";
+
 import Icon from "@charlie-portfolio/common-icons/components/Icon.astro";
+
+interface Props {
+  page: GalleryName;
+}
+
+const { page } = Astro.props;
+
+const base = import.meta.env.BASE_URL;
 ---
 
 <PageLayout>
   <BodyLayout>
-    <svg xmlns="http://www.w3.org/2000/svg" class="hidden">
+    <SymbolAtlas>
+      <Icon symbol id="icon-instagram" name="instagram" />
+      <Icon symbol id="icon-bluesky" name="bluesky" />
       <Icon symbol id="icon-twitter" name="twitter" />
+      <Icon symbol id="icon-reddit" name="reddit" />
+      <Icon symbol id="icon-linkedin" name="linkedin" />
 
       <slot name="icons" />
-    </svg>
+    </SymbolAtlas>
+
+    <Header>
+      <NavigationList>
+        <li {...page === "gallery" && { "data-selected": true }}>
+          <a href={`${base}gallery`}>Gallery</a>
+        </li>
+        <li {...page === "fan-art" && { "data-selected": true }}>
+          <a href={`${base}fan-art`}>Fan Art</a>
+        </li>
+        <li {...page === "concept-art" && { "data-selected": true }}>
+          <a href={`${base}concept-art`}>Concept Art</a>
+        </li>
+      </NavigationList>
+    </Header>
 
     <MainLayout>
       <slot name="main-content" />
     </MainLayout>
+
+    <Footer>
+      <ContactList />
+    </Footer>
 
     <slot name="post-content" />
   </BodyLayout>

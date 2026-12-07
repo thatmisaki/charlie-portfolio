@@ -1,0 +1,27 @@
+---
+
+---
+
+<nav data-role="site-navigation">
+  <ul>
+    <slot />
+  </ul>
+</nav>
+
+<style is:global>
+  @reference "@charlie-portfolio/common-styles";
+
+  @layer components {
+    nav[data-role="site-navigation"] > ul {
+      @apply flex flex-row gap-4;
+
+      > li {
+        @apply text-lg underline-offset-6;
+
+        &[data-selected] {
+          @apply underline;
+        }
+      }
+    }
+  }
+</style>
