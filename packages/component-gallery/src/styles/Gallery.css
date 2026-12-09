@@ -1,0 +1,7 @@
+@reference "@charlie-portfolio/config-tailwindcss";
+
+@layer components {
+  div[data-role="column"] {
+    @apply flex flex-col gap-y-[inherit];
+  }
+}

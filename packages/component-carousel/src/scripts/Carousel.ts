@@ -40,8 +40,6 @@ export default class CarouselElement extends HTMLElement {
 
   public disconnectedCallback() {
     this.removeEventListener("click", this.handleDispatch);
-
-    this.items = [];
   }
 
   public select(index: number) {

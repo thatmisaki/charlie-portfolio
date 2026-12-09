@@ -1,7 +1,11 @@
 ---
+import type { HTMLAttributes } from "astro/types";
 
+export interface Props extends HTMLAttributes<"svg"> {}
+
+const props = Astro.props;
 ---
 
-<svg xmlns="http://www.w3.org/2000/svg" class="hidden">
+<svg xmlns="http://www.w3.org/2000/svg" class="hidden" {...props}>
   <slot />
 </svg>

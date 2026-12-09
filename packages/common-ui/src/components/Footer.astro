@@ -1,8 +1,12 @@
 ---
+import type { HTMLAttributes } from "astro/types";
 
+export interface Props extends HTMLAttributes<"footer"> {}
+
+const props = Astro.props;
 ---
 
-<footer data-role="site-footer">
+<footer data-role="site-footer" {...props}>
   <a href="mailto:charlieriback@gmail.com">charlieriback@gmail.com</a>
 
   <small>Copyright @ 2026</small>

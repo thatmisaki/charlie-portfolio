@@ -228,6 +228,9 @@ catalogs:
     prettier-plugin-tailwindcss:
       specifier: ^0.8.1
       version: 0.8.1
+    style-observer:
+      specifier: ^0.1.2
+      version: 0.1.2
     tailwind-merge:
       specifier: ^3.7.0
       version: 3.7.1
@@ -471,6 +474,9 @@ importers:
       astro:
         specifier: 'catalog:'
         version: 7.4.13(@types/node@26.6.6)(jiti@2.7.0)(yaml@2.9.1)
+      style-observer:
+        specifier: 'catalog:'
+        version: 0.1.2
       tailwindcss:
         specifier: 'catalog:'
         version: 4.3.5
@@ -484,6 +490,9 @@ importers:
       '@charlie-portfolio/config-eslint':
         specifier: workspace:*
         version: link:../config-eslint
+      '@charlie-portfolio/config-tailwindcss':
+        specifier: workspace:*
+        version: link:../config-tailwindcss
       '@charlie-portfolio/config-tsconfig':
         specifier: workspace:*
         version: link:../config-tsconfig
@@ -2762,6 +2771,9 @@ packages:
   strip-json-comments@5.0.3:
     resolution: {integrity: sha512-1tB5mhVo7U+ETBKNf92xT4hrQa3pm0MZ0PQvuDnWgAAGHDsfp4lPSpiS6psrSiet87wyGPh9ft6wmhOMQ0hDiw==}
     engines: {node: '>=14.16'}
+
+  style-observer@0.1.2:
+    resolution: {integrity: sha512-VdGkVx7dGqEzosau63CI33vRJsAGKPJCXyS9f5ze7gFbgsXm0wt5liXUNB9+YjyfhMyD+iTwNa7sM4cvpP3N9Q==}
 
   suf-log@2.5.3:
     resolution: {integrity: sha512-KvC8OPjzdNOe+xQ4XWJV2whQA0aM1kGVczMQ8+dStAO6KfEB140JEVQ9dE76ONZ0/Ylf67ni4tILPJB41U0eow==}
@@ -5298,6 +5310,8 @@ snapshots:
       ansi-regex: 6.6.0
 
   strip-json-comments@5.0.3: {}
+
+  style-observer@0.1.2: {}
 
   suf-log@2.5.3:
     dependencies:

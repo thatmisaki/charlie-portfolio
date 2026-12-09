@@ -1,8 +1,12 @@
 ---
+import type { HTMLAttributes } from "astro/types";
 
+export interface Props extends HTMLAttributes<"header"> {}
+
+const props = Astro.props;
 ---
 
-<header data-role="site-header">
+<header data-role="site-header" {...props}>
   <span>Charlie Riback</span>
 
   <slot />

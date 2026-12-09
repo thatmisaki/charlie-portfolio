@@ -7,7 +7,8 @@
     "./*": "./src/*"
   },
   "imports": {
-    "#scripts/*": "./src/scripts/*"
+    "#scripts/*": "./src/scripts/*",
+    "#styles/*": "./src/styles/*"
   },
   "scripts": {
     "astro": "astro",
@@ -21,11 +22,15 @@
     "@astrojs/check": "catalog:",
     "@charlie-portfolio/common-types": "workspace:*",
     "@charlie-portfolio/config-eslint": "workspace:*",
+    "@charlie-portfolio/config-tailwindcss": "workspace:*",
     "@charlie-portfolio/config-tsconfig": "workspace:*",
     "eslint": "catalog:"
   },
   "peerDependencies": {
     "astro": "catalog:",
     "tailwindcss": "catalog:"
+  },
+  "dependencies": {
+    "style-observer": "catalog:"
   }
 }

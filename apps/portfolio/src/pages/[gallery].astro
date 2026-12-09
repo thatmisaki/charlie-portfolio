@@ -69,7 +69,10 @@ const { images } = Astro.props;
   </Fragment>
 
   <Fragment slot="main-content">
-    <Gallery id="gallery">
+    <Gallery
+      id="gallery"
+      class="group/gallery not-supports-grid-lanes:not-[&:defined]:invisible"
+    >
       {
         images.map((image, idx) => (
           <GalleryItem image={image} {...(idx < 6 && { loading: "eager" })} />

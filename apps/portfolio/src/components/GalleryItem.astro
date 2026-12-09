@@ -25,7 +25,7 @@ const { image, loading } = Astro.props;
 
   @layer components {
     a[data-role="gallery-item"] {
-      @apply overflow-hidden transition-[opacity,translate] not-supports-grid-lanes:aspect-square starting:opacity-0 motion-safe:starting:translate-y-6;
+      @apply overflow-hidden transition-[opacity,translate] duration-300 not-supports-grid-lanes:not-group-data-connected/gallery:aspect-square starting:opacity-0 motion-safe:starting:translate-y-8;
 
       transition-delay: calc((sibling-index() - 1) * 50ms);
 
