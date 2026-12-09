@@ -1,7 +1,7 @@
 ---
 import type { ImageMeta } from "@charlie-portfolio/common-collections/types/index.ts";
 
-import { Image } from "astro:assets";
+import { Picture } from "astro:assets";
 
 import PreviewItem from "@charlie-portfolio/common-ui/components/PreviewItem.astro";
 
@@ -10,9 +10,21 @@ interface Props {
 }
 
 const { image } = Astro.props;
+
+const formats = import.meta.env.DEV ? ["webp"] : ["avif", "webp"];
 ---
 
 <PreviewItem data-src={image.title}>
-  <Image src={image.asset} alt={image.title} />
+  <Picture {formats} src={image.asset} alt={image.title} />
   <Fragment slot="caption">{image.title}</Fragment>
 </PreviewItem>
+
+<style is:global>
+  @reference "@charlie-portfolio/common-styles";
+
+  @layer components {
+    figure[data-role="preview-card"] > picture {
+      @apply min-h-0;
+    }
+  }
+</style>

@@ -1,7 +1,7 @@
 ---
 import type { ImageMeta } from "@charlie-portfolio/common-collections/types/index.ts";
 
-import { Image } from "astro:assets";
+import { Picture } from "astro:assets";
 
 interface Props {
   image: ImageMeta;
@@ -9,6 +9,10 @@ interface Props {
 }
 
 const { image, loading } = Astro.props;
+
+const formats = import.meta.env.DEV ? ["webp"] : ["avif", "webp"];
+
+const layout = import.meta.env.DEV ? undefined : "constrained";
 ---
 
 <a
@@ -17,7 +21,7 @@ const { image, loading } = Astro.props;
   data-src={image.title}
   class="group"
 >
-  <Image src={image.asset} alt={image.title} {loading} />
+  <Picture {layout} {formats} src={image.asset} alt={image.title} {loading} />
 </a>
 
 <style is:global>
