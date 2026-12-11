@@ -1,308 +1,410 @@
 {
   "2B Portrait": {
-    "path": "../images/2B Portrait.png"
+    "path": "../images/2B Portrait.png",
+    "createdAt": "2025-03"
   },
   "Ahsoka Portrait": {
-    "path": "../images/Ahsoka Portrait.jpg"
+    "path": "../images/Ahsoka Portrait.jpg",
+    "createdAt": "2023-08"
   },
   "Ash and Fire": {
-    "path": "../images/Ash and Fire.jpg"
+    "path": "../images/Ash and Fire.jpg",
+    "createdAt": "2024-01"
   },
   "Beach Weather": {
-    "path": "../images/Beach Weather.jpg"
+    "path": "../images/Beach Weather.jpg",
+    "createdAt": "2022-02"
   },
   "Blood Moon": {
-    "path": "../images/Blood Moon.jpg"
+    "path": "../images/Blood Moon.jpg",
+    "createdAt": "2023-05"
   },
   "Blue Rose Character Lineup": {
-    "path": "../images/Blue Rose Character Lineup.jpg"
+    "path": "../images/Blue Rose Character Lineup.jpg",
+    "createdAt": "2022-02"
   },
   "Blue Rose Glacier Concepts": {
-    "path": "../images/Blue Rose Glacier Concepts.jpg"
+    "path": "../images/Blue Rose Glacier Concepts.jpg",
+    "createdAt": "2022-02"
   },
   "Blue Rose Location Thumbnails- Exterior": {
-    "path": "../images/Blue Rose Location Thumbnails- Exterior.jpg"
+    "path": "../images/Blue Rose Location Thumbnails- Exterior.jpg",
+    "createdAt": "2022-03"
   },
   "Blue Rose Location Thumbnails- Interior": {
-    "path": "../images/Blue Rose Location Thumbnails- Interior.jpg"
+    "path": "../images/Blue Rose Location Thumbnails- Interior.jpg",
+    "createdAt": "2022-03"
   },
   "Blue Rose Locations- Outside the Blue Rose": {
-    "path": "../images/Blue Rose Locations- Outside the Blue Rose.jpg"
+    "path": "../images/Blue Rose Locations- Outside the Blue Rose.jpg",
+    "createdAt": "2022-03"
   },
   "Blue Rose Locations- Storage Room": {
-    "path": "../images/Blue Rose Locations- Storage Room.jpg"
+    "path": "../images/Blue Rose Locations- Storage Room.jpg",
+    "createdAt": "2022-03"
   },
   "Blue Rose Madeline Adolescent": {
-    "path": "../images/Blue Rose Madeline Adolescent.jpg"
+    "path": "../images/Blue Rose Madeline Adolescent.jpg",
+    "createdAt": "2022-02"
   },
   "Blue Rose Madeline Concepts": {
-    "path": "../images/Blue Rose Madeline Concepts.jpg"
+    "path": "../images/Blue Rose Madeline Concepts.jpg",
+    "createdAt": "2022-01"
   },
   "Blue Rose Madeline Young": {
-    "path": "../images/Blue Rose Madeline Young.jpg"
+    "path": "../images/Blue Rose Madeline Young.jpg",
+    "createdAt": "2022-02"
   },
   "Blue Rose Props": {
-    "path": "../images/Blue Rose Props.jpg"
+    "path": "../images/Blue Rose Props.jpg",
+    "createdAt": "2022-02"
   },
   "Blue Rose Story Scene 1 Thumbnails": {
-    "path": "../images/Blue Rose Story Scene 1 Thumbnails.jpg"
+    "path": "../images/Blue Rose Story Scene 1 Thumbnails.jpg",
+    "createdAt": "2022-03"
   },
   "Blue Rose Story Scene 1- Graceless Reach": {
-    "path": "../images/Blue Rose Story Scene 1- Graceless Reach.jpg"
+    "path": "../images/Blue Rose Story Scene 1- Graceless Reach.jpg",
+    "createdAt": "2022-04"
   },
   "Blue Rose Story Scene 2 Thumbnails": {
-    "path": "../images/Blue Rose Story Scene 2 Thumbnails.jpg"
+    "path": "../images/Blue Rose Story Scene 2 Thumbnails.jpg",
+    "createdAt": "2022-03"
   },
   "Blue Rose Story Scene 2- Morning Coffee": {
-    "path": "../images/Blue Rose Story Scene 2- Morning Coffee.jpg"
+    "path": "../images/Blue Rose Story Scene 2- Morning Coffee.jpg",
+    "createdAt": "2022-04"
   },
   "Bone Fields": {
-    "path": "../images/Bone Fields.jpg"
+    "path": "../images/Bone Fields.jpg",
+    "createdAt": "2022-02"
   },
   "Born Again": {
-    "path": "../images/Born Again.png"
+    "path": "../images/Born Again.png",
+    "createdAt": "2025-03"
   },
   "Breath of Fire": {
-    "path": "../images/Breath of Fire.jpg"
+    "path": "../images/Breath of Fire.jpg",
+    "createdAt": "2022-08"
   },
   "Cat Nap": {
-    "path": "../images/Cat Nap.jpg"
+    "path": "../images/Cat Nap.jpg",
+    "createdAt": "2022-02"
   },
   "Chasryn Portrait": {
-    "path": "../images/Chasryn Portrait.jpg"
+    "path": "../images/Chasryn Portrait.jpg",
+    "createdAt": "2022-05"
   },
   "Cleaning Up": {
-    "path": "../images/Cleaning Up.jpg"
+    "path": "../images/Cleaning Up.jpg",
+    "createdAt": "2021-09"
   },
   "Comfort Zelda": {
-    "path": "../images/Comfort Zelda.jpg"
+    "path": "../images/Comfort Zelda.jpg",
+    "createdAt": "2023-02"
   },
   "Crystalline": {
-    "path": "../images/Crystalline.jpg"
+    "path": "../images/Crystalline.jpg",
+    "createdAt": "2023-05"
   },
   "Crystalline - Clear": {
-    "path": "../images/Crystalline - Clear.png"
+    "path": "../images/Crystalline - Clear.png",
+    "createdAt": "2023-05"
   },
   "Darwin Towers Character Art- Hans": {
-    "path": "../images/Darwin Towers Character Art- Hans.jpg"
+    "path": "../images/Darwin Towers Character Art- Hans.jpg",
+    "createdAt": "2022-11"
   },
   "Darwin Towers Character Art- Hans and Nadine Roughs": {
-    "path": "../images/Darwin Towers Character Art- Hans and Nadine Roughs.jpg"
+    "path": "../images/Darwin Towers Character Art- Hans and Nadine Roughs.jpg",
+    "createdAt": "2022-09"
   },
   "Darwin Towers Character Art- Killian": {
-    "path": "../images/Darwin Towers Character Art- Killian.jpg"
+    "path": "../images/Darwin Towers Character Art- Killian.jpg",
+    "createdAt": "2022-06"
   },
   "Darwin Towers Character Art- Killian Roughs": {
-    "path": "../images/Darwin Towers Character Art- Killian Roughs.jpg"
+    "path": "../images/Darwin Towers Character Art- Killian Roughs.jpg",
+    "createdAt": "2022-05"
   },
   "Darwin Towers Character Art- Killian and Surv": {
-    "path": "../images/Darwin Towers Character Art- Killian and Surv.jpg"
+    "path": "../images/Darwin Towers Character Art- Killian and Surv.jpg",
+    "createdAt": "2022-05"
   },
   "Darwin Towers Character Art- Nadine": {
-    "path": "../images/Darwin Towers Character Art- Nadine.jpg"
+    "path": "../images/Darwin Towers Character Art- Nadine.jpg",
+    "createdAt": "2022-11"
   },
   "Darwin Towers Character Art- Proles": {
-    "path": "../images/Darwin Towers Character Art- Proles.jpg"
+    "path": "../images/Darwin Towers Character Art- Proles.jpg",
+    "createdAt": "2022-05"
   },
   "Darwin Towers Character Art- Surv 1": {
-    "path": "../images/Darwin Towers Character Art- Surv 1.jpg"
+    "path": "../images/Darwin Towers Character Art- Surv 1.jpg",
+    "createdAt": "2022-05"
   },
   "Darwin Towers Character Art- Surv 2": {
-    "path": "../images/Darwin Towers Character Art- Surv 2.jpg"
+    "path": "../images/Darwin Towers Character Art- Surv 2.jpg",
+    "createdAt": "2022-07"
   },
   "Darwin Towers Concept Art- Cityscape": {
-    "path": "../images/Darwin Towers Concept Art- Cityscape.jpg"
+    "path": "../images/Darwin Towers Concept Art- Cityscape.jpg",
+    "createdAt": "2022-07"
   },
   "Darwin Towers Concept Art- Killian Smoking": {
-    "path": "../images/Darwin Towers Concept Art- Killian Smoking.jpg"
+    "path": "../images/Darwin Towers Concept Art- Killian Smoking.jpg",
+    "createdAt": "2022-06"
   },
   "Darwin Towers Concept Art- Main Street": {
-    "path": "../images/Darwin Towers Concept Art- Main Street.jpg"
+    "path": "../images/Darwin Towers Concept Art- Main Street.jpg",
+    "createdAt": "2022-07"
   },
   "Darwin Towers Concept Art- Screen Interaction": {
-    "path": "../images/Darwin Towers Concept Art- Screen Interaction.jpg"
+    "path": "../images/Darwin Towers Concept Art- Screen Interaction.jpg",
+    "createdAt": "2022-07"
   },
   "Darwin Towers Concept Art- Skyline": {
-    "path": "../images/Darwin Towers Concept Art- Skyline.jpg"
+    "path": "../images/Darwin Towers Concept Art- Skyline.jpg",
+    "createdAt": "2022-08"
   },
   "Darwin Towers Concept Art- Skyscraper": {
-    "path": "../images/Darwin Towers Concept Art- Skyscraper.jpg"
+    "path": "../images/Darwin Towers Concept Art- Skyscraper.jpg",
+    "createdAt": "2022-04"
   },
   "Darwin Towers Concept Art- Square": {
-    "path": "../images/Darwin Towers Concept Art- Square.jpg"
+    "path": "../images/Darwin Towers Concept Art- Square.jpg",
+    "createdAt": "2022-07"
   },
   "Darwin Towers Concept Art- View From Below": {
-    "path": "../images/Darwin Towers Concept Art- View From Below.jpg"
+    "path": "../images/Darwin Towers Concept Art- View From Below.jpg",
+    "createdAt": "2022-08"
   },
   "Darwin Towers- Building Concept Refined": {
-    "path": "../images/Darwin Towers- Building Concept Refined.jpg"
+    "path": "../images/Darwin Towers- Building Concept Refined.jpg",
+    "createdAt": "2022-11"
   },
   "Darwin Towers- Building Concepts 1": {
-    "path": "../images/Darwin Towers- Building Concepts 1.jpg"
+    "path": "../images/Darwin Towers- Building Concepts 1.jpg",
+    "createdAt": "2022-09"
   },
   "Darwin Towers- Building Concepts 2": {
-    "path": "../images/Darwin Towers- Building Concepts 2.jpg"
+    "path": "../images/Darwin Towers- Building Concepts 2.jpg",
+    "createdAt": "2022-09"
   },
   "Dead City": {
-    "path": "../images/Dead City.jpg"
+    "path": "../images/Dead City.jpg",
+    "createdAt": "2024-03"
   },
   "Death and I": {
-    "path": "../images/Death and I.jpg"
+    "path": "../images/Death and I.jpg",
+    "createdAt": "2023-01"
   },
   "Dream Creature- Body Roughs": {
-    "path": "../images/Dream Creature- Body Roughs.jpg"
+    "path": "../images/Dream Creature- Body Roughs.jpg",
+    "createdAt": "2026-03"
   },
   "Dream Creature- Design": {
-    "path": "../images/Dream Creature- Design.jpg"
+    "path": "../images/Dream Creature- Design.jpg",
+    "createdAt": "2026-04"
   },
   "Dream Creature- Design Details": {
-    "path": "../images/Dream Creature- Design Details.jpg"
+    "path": "../images/Dream Creature- Design Details.jpg",
+    "createdAt": "2026-04"
   },
   "Dream Creature- Fang Concepts": {
-    "path": "../images/Dream Creature- Fang Concepts.jpg"
+    "path": "../images/Dream Creature- Fang Concepts.jpg",
+    "createdAt": "2026-04"
   },
   "Dream Creature- Final": {
-    "path": "../images/Dream Creature- Final.png"
+    "path": "../images/Dream Creature- Final.png",
+    "createdAt": "2026-06"
   },
   "Dream Creature- Pose Concepts": {
-    "path": "../images/Dream Creature- Pose Concepts.jpg"
+    "path": "../images/Dream Creature- Pose Concepts.jpg",
+    "createdAt": "2026-05"
   },
   "Duna Dress": {
-    "path": "../images/Duna Dress.png"
+    "path": "../images/Duna Dress.png",
+    "createdAt": "2025-07"
   },
   "Eleven-Year Countdown": {
-    "path": "../images/Eleven-Year Countdown.jpg"
+    "path": "../images/Eleven-Year Countdown.jpg",
+    "createdAt": "2022-04"
   },
   "Ember Fox": {
-    "path": "../images/Ember Fox.png"
+    "path": "../images/Ember Fox.png",
+    "createdAt": "2024-05"
   },
   "Eons and Eons": {
-    "path": "../images/Eons and Eons.jpg"
+    "path": "../images/Eons and Eons.jpg",
+    "createdAt": "2023-11"
   },
   "False Face": {
-    "path": "../images/False Face.png"
+    "path": "../images/False Face.png",
+    "createdAt": "2026-01"
   },
   "Feraligatr": {
-    "path": "../images/Feraligatr.jpg"
+    "path": "../images/Feraligatr.jpg",
+    "createdAt": "2023-10"
   },
   "Gardevoir Delta": {
-    "path": "../images/Gardevoir Delta.png"
+    "path": "../images/Gardevoir Delta.png",
+    "createdAt": "2025-11"
   },
   "Geothermal": {
-    "path": "../images/Geothermal.jpg"
+    "path": "../images/Geothermal.jpg",
+    "createdAt": "2023-03"
   },
   "Glass Ball": {
-    "path": "../images/Glass Ball.png"
+    "path": "../images/Glass Ball.png",
+    "createdAt": "2024-02"
   },
   "Guinevere and Guinevere": {
-    "path": "../images/Guinevere and Guinevere.png"
+    "path": "../images/Guinevere and Guinevere.png",
+    "createdAt": "2025-10"
   },
   "Hisuian Zoroark": {
-    "path": "../images/Hisuian Zoroark.png"
+    "path": "../images/Hisuian Zoroark.png",
+    "createdAt": "2025-06"
   },
   "Latiaskitty": {
-    "path": "../images/Latiaskitty.png"
+    "path": "../images/Latiaskitty.png",
+    "createdAt": "2025-06"
   },
   "Leafeon Commission": {
-    "path": "../images/Leafeon Commission.png"
+    "path": "../images/Leafeon Commission.png",
+    "createdAt": "2026-04"
   },
   "Leafeon Commission- Full Rough A": {
-    "path": "../images/Leafeon Commission- Full Rough A.jpg"
+    "path": "../images/Leafeon Commission- Full Rough A.jpg",
+    "createdAt": "2026-01"
   },
   "Leafeon Commission- Costume Designs": {
-    "path": "../images/Leafeon Commission- Costume Designs.png"
+    "path": "../images/Leafeon Commission- Costume Designs.png",
+    "createdAt": "2025-12"
   },
   "Leafeon Commission- Costume Update": {
-    "path": "../images/Leafeon Commission- Costume Update.png"
+    "path": "../images/Leafeon Commission- Costume Update.png",
+    "createdAt": "2026-01"
   },
   "Leafeon Commission- Full Rough B": {
-    "path": "../images/Leafeon Commission- Full Rough B.jpg"
+    "path": "../images/Leafeon Commission- Full Rough B.jpg",
+    "createdAt": "2026-01"
   },
   "Loft": {
-    "path": "../images/Loft.jpg"
+    "path": "../images/Loft.jpg",
+    "createdAt": "2022-11"
   },
   "Makise Kurisu": {
-    "path": "../images/Makise Kurisu.png"
+    "path": "../images/Makise Kurisu.png",
+    "createdAt": "2023-10"
   },
   "Midnight Princess": {
-    "path": "../images/Midnight Princess.jpg"
+    "path": "../images/Midnight Princess.jpg",
+    "createdAt": "2024-05"
   },
   "Mollow and Mountain": {
-    "path": "../images/Mollow and Mountain.jpg"
+    "path": "../images/Mollow and Mountain.jpg",
+    "createdAt": "2022-12"
   },
   "Morgan": {
-    "path": "../images/Morgan.png"
+    "path": "../images/Morgan.png",
+    "createdAt": "2025-08"
   },
   "Opal Deer": {
-    "path": "../images/Opal Deer.jpg"
+    "path": "../images/Opal Deer.jpg",
+    "createdAt": "2023-07"
   },
   "Overheated": {
-    "path": "../images/Overheated.jpg"
+    "path": "../images/Overheated.jpg",
+    "createdAt": "2022-11"
   },
   "Rhue Glow": {
-    "path": "../images/Rhue Glow.png"
+    "path": "../images/Rhue Glow.png",
+    "createdAt": "2025-06"
   },
   "Rhue- Character Lineup": {
-    "path": "../images/Rhue- Character Lineup.jpg"
+    "path": "../images/Rhue- Character Lineup.jpg",
+    "createdAt": "2021-04"
   },
   "Rhue- Locations- Abandoned Subway": {
-    "path": "../images/Rhue- Locations- Abandoned Subway.jpg"
+    "path": "../images/Rhue- Locations- Abandoned Subway.jpg",
+    "createdAt": "2021-12"
   },
   "Rhue- Locations- Mollow's House": {
-    "path": "../images/Rhue- Locations- Mollow's House.jpg"
+    "path": "../images/Rhue- Locations- Mollow's House.jpg",
+    "createdAt": "2021-12"
   },
   "Rhue- Mollow Costume Design": {
-    "path": "../images/Rhue- Mollow Costume Design.png"
+    "path": "../images/Rhue- Mollow Costume Design.png",
+    "createdAt": "2022-08"
   },
   "Rhue- Mollow Full Body": {
-    "path": "../images/Rhue- Mollow Full Body.jpg"
+    "path": "../images/Rhue- Mollow Full Body.jpg",
+    "createdAt": "2021-04"
   },
   "Rhue- Rhue and Chasryn": {
-    "path": "../images/Rhue- Rhue and Chasryn.png"
+    "path": "../images/Rhue- Rhue and Chasryn.png",
+    "createdAt": "2023-01"
   },
   "Rhue- Rhue and Mollow Recon Costumes": {
-    "path": "../images/Rhue- Rhue and Mollow Recon Costumes.jpg"
+    "path": "../images/Rhue- Rhue and Mollow Recon Costumes.jpg",
+    "createdAt": "2023-12"
   },
   "Rhue- September Full Body": {
-    "path": "../images/Rhue- September Full Body.jpg"
+    "path": "../images/Rhue- September Full Body.jpg",
+    "createdAt": "2021-04"
   },
   "Scarlet Portrait": {
-    "path": "../images/Scarlet Portrait.jpg"
+    "path": "../images/Scarlet Portrait.jpg",
+    "createdAt": "2023-09"
   },
   "SelfBLOOM": {
-    "path": "../images/SelfBLOOM.png"
+    "path": "../images/SelfBLOOM.png",
+    "createdAt": "2026-07"
   },
   "Serperior": {
-    "path": "../images/Serperior.png"
+    "path": "../images/Serperior.png",
+    "createdAt": "2024-07"
   },
   "Spotlight": {
-    "path": "../images/Spotlight.jpg"
+    "path": "../images/Spotlight.jpg",
+    "createdAt": "2023-02"
   },
   "Standoff": {
-    "path": "../images/Standoff.jpg"
+    "path": "../images/Standoff.jpg",
+    "createdAt": "2023-08"
   },
   "Starwalker": {
-    "path": "../images/Starwalker.png"
+    "path": "../images/Starwalker.png",
+    "createdAt": "2022-06"
   },
   "Submerged": {
-    "path": "../images/Submerged.png"
+    "path": "../images/Submerged.png",
+    "createdAt": "2024-12"
   },
   "Take Aim": {
-    "path": "../images/Take Aim.jpg"
+    "path": "../images/Take Aim.jpg",
+    "createdAt": "2022-06"
   },
   "The Light Dragon": {
-    "path": "../images/The Light Dragon.jpg"
+    "path": "../images/The Light Dragon.jpg",
+    "createdAt": "2023-06"
   },
   "The Nomad": {
-    "path": "../images/The Nomad.jpg"
+    "path": "../images/The Nomad.jpg",
+    "createdAt": "2022-08"
   },
   "This Way": {
-    "path": "../images/This Way.jpg"
+    "path": "../images/This Way.jpg",
+    "createdAt": "2023-05"
   },
   "Zeldragon": {
-    "path": "../images/Zeldragon.png"
+    "path": "../images/Zeldragon.png",
+    "createdAt": "2024-01"
   },
   "Zorua Full Art": {
-    "path": "../images/Zorua Full Art.png"
+    "path": "../images/Zorua Full Art.png",
+    "createdAt": "2025-02"
   }
 }

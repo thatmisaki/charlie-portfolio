@@ -11,6 +11,9 @@ export default defineCollection({
     z
       .object({
         path: image(),
+        createdAt: z
+          .string()
+          .regex(/^\d{4}-(0[1-9]|1[0-2])$/, "Expected date format 'YYYY-MM'"),
       })
-      .transform(({ path }) => ({ asset: path })),
+      .transform(({ path, ...rest }) => ({ asset: path, ...rest })),
 });

@@ -7,4 +7,5 @@ export type GalleryName = (typeof GALLERY_NAMES)[number];
 export interface ImageMeta {
   title: string;
   asset: ImageMetadata;
+  createdAt: string;
 }
