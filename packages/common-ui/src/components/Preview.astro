@@ -56,7 +56,7 @@ const { icons = {}, ...props } = Astro.props;
 
   @layer components {
     image-carousel[data-role="preview"] {
-      @apply gap-md flex flex-1 flex-row;
+      @apply gap-md flex min-h-0 flex-1 flex-row;
 
       > button[data-slot="carousel-prev"],
       > button[data-slot="carousel-next"] {
