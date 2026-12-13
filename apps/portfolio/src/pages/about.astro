@@ -1,0 +1,88 @@
+---
+import type { ImageMeta } from "@charlie-portfolio/common-collections/types/index.js";
+
+import { getEntry } from "astro:content";
+
+import { Picture } from "astro:assets";
+
+import PageLayout from "#layouts/PageLayout.astro";
+
+const portraitPromise = getEntry("images", "SelfBLOOM");
+
+if (portraitPromise == undefined) {
+  throw new Error("Invalid image entry: 'SelfBLOOM'");
+}
+
+const portrait: ImageMeta = await portraitPromise.then((entry) => ({
+  title: entry.id,
+  ...entry.data,
+}));
+
+const formats = import.meta.env.DEV ? ["webp"] : ["avif", "webp"];
+
+const layout = import.meta.env.DEV ? undefined : "constrained";
+---
+
+<PageLayout page="about">
+  <Fragment slot="main-content">
+    <main class="my-auto flex grid-cols-2 flex-col gap-8 lg:grid">
+      <Picture
+        {layout}
+        {formats}
+        src={portrait.asset}
+        alt={portrait.title}
+        loading="eager"
+      />
+
+      <div>
+        <p>
+          Charlie Riback Zeifman is a Toronto-based 2D concept artist and
+          Illustrator. She specializes in character and costume design, creature
+          design, background painting, and cover art. Charlie is naturally drawn
+          to creating artworks with ties to Fantasy and Science-Fiction, but
+          does her best work-- regardless of genre-- through the use of ideas
+          and stories that are striking and powerful.
+        </p>
+
+        <p>
+          Charlie has taken on numerous freelance and commission-based jobs
+          throughout her career so far. These include the creation of character
+          designs and concept art within small studio projects, as well as fully
+          rendered character stills, costume art, and hand-painted illustrations
+          for private clients.
+        </p>
+
+        <p>
+          When making collaborative work, Charlie prioritizes communication
+          above all else. She makes immediate effort to learn the context
+          surrounding each new project, and asks clients for descriptions,
+          details, and visual ideas of what they are looking for as a finished
+          product. Her creative process is kept flexible and open to change or
+          critique, as those she works with are given continuous updates across
+          a project's timeline.
+        </p>
+
+        <p>
+          Likewise, her finished pieces themselves are made with a focus on
+          communication. Charlie transforms compelling ideas into works of art
+          with an interwoven narrative, strong design language, and a distinct
+          visual identity.
+        </p>
+      </div>
+    </main>
+  </Fragment>
+</PageLayout>
+
+<style is:global>
+  @reference "@charlie-portfolio/common-styles";
+
+  @layer components {
+    main > div {
+      @apply -order-1 lg:order-0 xl:text-lg;
+
+      > * + * {
+        @apply mt-3;
+      }
+    }
+  }
+</style>

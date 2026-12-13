@@ -1,11 +1,12 @@
 ---
 import "#styles/global.css";
 
-import type { GalleryName } from "@charlie-portfolio/common-collections/types/index.ts";
+import type { PageName } from "#types";
+
+import { PAGE_NAMES, PAGE_TITLES } from "#constants";
 
 import BodyLayout from "@charlie-portfolio/common-ui/layouts/BodyLayout.astro";
 import PageLayout from "@charlie-portfolio/common-ui/layouts/PageLayout.astro";
-import MainLayout from "@charlie-portfolio/common-ui/layouts/MainLayout.astro";
 
 import Header from "@charlie-portfolio/common-ui/components/Header.astro";
 import Footer from "@charlie-portfolio/common-ui/components/Footer.astro";
@@ -18,7 +19,7 @@ import SymbolAtlas from "@charlie-portfolio/common-ui/components/SymbolAtlas.ast
 import Icon from "@charlie-portfolio/common-icons/components/Icon.astro";
 
 interface Props {
-  page: GalleryName;
+  page: PageName;
 }
 
 const { page } = Astro.props;
@@ -40,23 +41,19 @@ const base = import.meta.env.BASE_URL;
 
     <Header>
       <NavigationList>
-        <li {...page === "gallery" && { "data-selected": true }}>
-          <a href={`${base}gallery`}>Gallery</a>
-        </li>
-        <li {...page === "fan-art" && { "data-selected": true }}>
-          <a href={`${base}fan-art`}>Fan Art</a>
-        </li>
-        <li {...page === "concept-art" && { "data-selected": true }}>
-          <a href={`${base}concept-art`}>Concept Art</a>
-        </li>
+        {
+          PAGE_NAMES.map((pageName) => (
+            <li {...(page === pageName && { "data-selected": true })}>
+              <a href={`${base}${pageName}`}>{PAGE_TITLES[pageName]}</a>
+            </li>
+          ))
+        }
       </NavigationList>
     </Header>
 
-    <MainLayout>
-      <slot name="main-content" />
-    </MainLayout>
+    <slot name="main-content" />
 
-    <Footer>
+    <Footer class="lg:text-lg">
       <ContactList
         icons={{
           instagram: "#icon-instagram",

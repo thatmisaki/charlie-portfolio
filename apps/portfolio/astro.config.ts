@@ -5,7 +5,7 @@ import tailwindcss from "@tailwindcss/vite";
 
 // https://astro.build/config
 export default defineConfig({
-  base: "/charlie-site/",
+  base: "/charlie-portfolio/",
   compressHTML: false,
   build: {
     inlineStylesheets: "always",

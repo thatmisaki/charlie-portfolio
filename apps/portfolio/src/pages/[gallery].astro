@@ -38,12 +38,10 @@ export const getStaticPaths = (async () => {
       const galleryEntry = await getEntry("galleries", galleryName);
 
       if (galleryEntry == undefined) {
-        throw new Error(`Invalid gallery entry: ${galleryName}`);
+        throw new Error(`Invalid gallery entry: '${galleryName}'`);
       }
 
       const imageEntries = await getEntries(galleryEntry.data.images);
-
-      console.log(await getEntry("images", "Born Again"));
 
       return {
         params: { gallery: galleryName },
@@ -71,16 +69,18 @@ const { images } = Astro.props;
   </Fragment>
 
   <Fragment slot="main-content">
-    <Gallery
-      id="gallery"
-      class="group/gallery not-supports-grid-lanes:not-[&:defined]:invisible"
-    >
-      {
-        images.map((image, idx) => (
-          <GalleryItem image={image} {...(idx < 6 && { loading: "eager" })} />
-        ))
-      }
-    </Gallery>
+    <main class="flex flex-1 flex-col">
+      <Gallery
+        id="gallery"
+        class="group/gallery not-supports-grid-lanes:not-[&:defined]:invisible"
+      >
+        {
+          images.map((image, idx) => (
+            <GalleryItem image={image} {...(idx < 6 && { loading: "eager" })} />
+          ))
+        }
+      </Gallery>
+    </main>
   </Fragment>
 
   <Fragment slot="post-content">

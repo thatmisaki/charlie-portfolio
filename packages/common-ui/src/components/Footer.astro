@@ -9,7 +9,7 @@ const props = Astro.props;
 <footer data-role="site-footer" {...props}>
   <a href="mailto:charlieriback@gmail.com">charlieriback@gmail.com</a>
 
-  <small>Copyright @ 2026</small>
+  <small class="[font-size:inherit]">Copyright @ 2026</small>
 
   <slot />
 </footer>
@@ -23,10 +23,6 @@ const props = Astro.props;
 
       > :first-child {
         @apply mr-auto;
-      }
-
-      > :nth-child(2) {
-        @apply text-base;
       }
 
       > :last-child {

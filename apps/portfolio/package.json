@@ -5,8 +5,10 @@
   "type": "module",
   "imports": {
     "#components/*": "./src/components/*",
+    "#constants": "./src/constants/index.ts",
     "#layouts/*": "./src/layouts/*",
-    "#styles/*": "./src/styles/*"
+    "#styles/*": "./src/styles/*",
+    "#types": "./src/types/index.ts"
   },
   "scripts": {
     "astro": "astro",
